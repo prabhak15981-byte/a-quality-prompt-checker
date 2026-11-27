@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>✦ PromptCheck</h2>
+    <p>AI Prompt Quality Checker</p>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Make Your Prompts <span>Powerful!</span></h1>
+        <p>Evaluate your AI prompts and improve your prompt engineering skills.</p>
+    </section>
+
+    <div class="container">
+
+        <!-- LEFT SIDE: INPUT -->
+        <section class="card">
+            <h2>Enter Your Prompt</h2>
+            <p>Paste or type your AI prompt below.</p>
+
+            <textarea id="promptInput"
+                placeholder="Enter your AI prompt here..."></textarea>
+
+            <p id="charCount">0 characters</p>
+
+            <div class="buttons">
+                <button class="check-btn" id="checkBtn">
+                    Check Prompt
+                </button>
+
+                <button class="sample-btn" id="sampleBtn">
+                    Load Sample Prompt
+                </button>
+
+                <button class="clear-btn" id="clearBtn">
+                    Clear
+                </button>
+            </div>
+
+            <p id="error" class="error"></p>
+        </section>
+
+        <!-- RIGHT SIDE: RESULTS -->
+        <section class="card">
+            <h2>Prompt Analysis</h2>
+
+            <div id="emptyState">
+                <p>Your analysis results will appear here.</p>
+            </div>
+
+            <div id="results" hidden>
+
+                <div class="score-box">
+                    <h1 id="score">0</h1>
+                    <p>Score out of 100</p>
+                    <h3 id="rating"></h3>
+                </div>
+
+                <h3>Progress</h3>
+
+                <div class="progress">
+                    <div id="progressBar"></div>
+                </div>
+
+                <p id="percentage">0%</p>
+
+                <h3>Five Components Checklist</h3>
+
+                <div id="componentList"></div>
+
+                <div class="suggestions">
+                    <h3>💡 Improvement Suggestions</h3>
+                    <ul id="suggestionList"></ul>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- LEARNING SECTION -->
+    <section class="learning">
+        <h2>Five Components of a Good Prompt</h2>
+
+        <div class="learning-grid">
+            <div><h3>1. Role</h3><p>Who should AI act as?</p></div>
+            <div><h3>2. Task</h3><p>What should AI do?</p></div>
+            <div><h3>3. Context</h3><p>What is the background?</p></div>
+            <div><h3>4. Constraints</h3><p>What rules should AI follow?</p></div>
+            <div><h3>5. Output Format</h3><p>How should the answer appear?</p></div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>AI Prompt Quality Checker | Created for College Students</p>
+</footer>
+
+</body>
+</html>

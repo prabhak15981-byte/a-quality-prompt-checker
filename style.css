@@ -1,0 +1,304 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+/* Header */
+header {
+    background: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+header h2 {
+    color: #e3424d;
+}
+
+header p {
+    color: #666;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero span {
+    color: #e3424d;
+}
+
+.hero p {
+    color: #666;
+}
+
+/* Main layout */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card > p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Text area */
+textarea {
+    width: 100%;
+    height: 200px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    resize: vertical;
+    font-size: 14px;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #e3424d;
+    box-shadow: 0 0 5px rgba(227,66,77,0.2);
+}
+
+#charCount {
+    text-align: right;
+    margin: 8px 0;
+    color: #888;
+    font-size: 12px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.check-btn {
+    background: #e3424d;
+    color: white;
+}
+
+.sample-btn {
+    background: #6559bd;
+    color: white;
+}
+
+.clear-btn {
+    background: #e9e9ef;
+    color: #333;
+}
+
+/* Error message */
+.error {
+    color: #d32f2f;
+    margin-top: 12px;
+}
+
+/* Score */
+.score-box {
+    text-align: center;
+    padding: 20px;
+    background: #fff3f3;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.score-box h1 {
+    font-size: 48px;
+    color: #e3424d;
+}
+
+.score-box p {
+    color: #666;
+}
+
+/* Progress bar */
+.progress {
+    width: 100%;
+    height: 12px;
+    background: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff8a65, #e3424d);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+/* Component checklist */
+#componentList {
+    margin-top: 15px;
+}
+
+.component {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.detected {
+    background: #e8f7ef;
+    color: #16885d;
+}
+
+.missing {
+    background: #fff0f0;
+    color: #d32f2f;
+}
+
+/* Suggestions */
+.suggestions {
+    margin-top: 20px;
+    padding: 15px;
+    background: #fff8e9;
+    border-radius: 10px;
+}
+
+.suggestions ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.suggestions li {
+    margin: 7px 0;
+    font-size: 13px;
+}
+
+/* Learning section */
+.learning {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.learning h2 {
+    margin-bottom: 20px;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.learning-grid div {
+    background: white;
+    padding: 20px 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.learning-grid h3 {
+    color: #e3424d;
+    margin-bottom: 8px;
+}
+
+.learning-grid p {
+    color: #666;
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Responsive design */
+@media (max-width: 850px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 15px;
+    }
+
+    header p {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+}
